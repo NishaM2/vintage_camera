@@ -1,7 +1,7 @@
 import { useEffect } from "react"
 import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
-import img from "../assets/Maincam.png"
+import img from "../assets/Maincam.webp"
 gsap.registerPlugin(ScrollTrigger)
 
 export default function CameraScroll() {
@@ -20,7 +20,7 @@ export default function CameraScroll() {
           start: "top top",
           endTrigger: ".collections", 
           end: "top top",
-          scrub: true,  
+          scrub: 1,  
         },
       })
       
@@ -45,7 +45,7 @@ export default function CameraScroll() {
           start: "top top",
           endTrigger: ".collections", 
           end: "top top",
-          scrub: true,  
+          scrub: 1,  
         },
       })
       
@@ -70,7 +70,7 @@ export default function CameraScroll() {
             start: "top top",
             endTrigger: ".collections",
             end: "top top",
-            scrub: true,
+            scrub: 1,
           },
         })
 

@@ -1,5 +1,5 @@
 import img from "../assets/Whitecam.png"
-import img1 from "../assets/Blackcam.png"
+import img1 from "../assets/Blackcam.webp"
 
 function Collection () {
     return (

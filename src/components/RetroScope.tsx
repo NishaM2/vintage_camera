@@ -1,4 +1,4 @@
-import img from  "../assets/car.png"
+import img from  "../assets/car.webp"
 import { motion } from "framer-motion"
 
 function Retroscope () {

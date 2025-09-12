@@ -1,7 +1,7 @@
 import { motion } from "framer-motion"
-import img1 from "../assets/vintage1.jpg"
-import img2 from "../assets/vintage2.jpg"
-import img3 from "../assets/vintage3.jpg"
+import img1 from "../assets/vintage1.webp"
+import img2 from "../assets/vintage2.webp"
+import img3 from "../assets/vintage3.webp"
 
 function Pictures () {
     return (
